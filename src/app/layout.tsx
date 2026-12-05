@@ -25,12 +25,12 @@ const opis =
 export const metadata: Metadata = {
   metadataBase: new URL(kontakt.url),
   title: {
-    default: "Witkowski & Copik – Dwuosobowa Orkiestra Funkowo-Bluesowa | Frywolnie Gryfując",
-    template: "%s | Witkowski & Copik",
+    default: "Copik & Witkowski – Dwuosobowa Orkiestra Funkowo-Bluesowa | Frywolnie Gryfując",
+    template: "%s | Copik & Witkowski",
   },
   description: opis,
   keywords: [
-    "Witkowski Copik",
+    "Copik Witkowski",
     "Marcin Copik",
     "Dominik Witkowski",
     "Frywolnie Gryfując",
@@ -46,7 +46,7 @@ export const metadata: Metadata = {
     locale: "pl_PL",
     url: "/",
     siteName: "Frywolnie Gryfując",
-    title: "Witkowski & Copik – Dwuosobowa Orkiestra Funkowo-Bluesowa",
+    title: "Copik & Witkowski – Dwuosobowa Orkiestra Funkowo-Bluesowa",
     description: opis,
   },
 };

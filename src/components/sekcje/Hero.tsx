@@ -22,8 +22,8 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-end gap-6 px-5 lg:grid-cols-[1.05fr_1fr]">
         <div className="relative z-10 pb-14 lg:pb-24">
           <h1 className="font-display text-[clamp(3rem,8vw,5.6rem)] leading-[0.95] tracking-tight text-krem-jasny uppercase drop-shadow-[0_3px_0_rgb(0_0_0/0.35)]">
-            Witkowski
-            <br />& Copik
+            Copik &
+            <br />Witkowski
           </h1>
           <span aria-hidden className="mt-5 block h-2 w-56 rounded-[1px] bg-pomarancz" />
           <p className="mt-5 max-w-md font-sans text-2xl leading-tight font-extrabold text-krem-jasny md:text-[1.75rem]">

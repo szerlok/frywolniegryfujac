@@ -54,8 +54,8 @@ export function Kontakt() {
                 className="hidden h-24 w-1.5 rotate-[20deg] bg-pomarancz sm:block"
               />
               <p className="font-display text-3xl leading-none uppercase md:text-4xl">
-                Witkowski
-                <br />& Copik
+                Copik &
+                <br />Witkowski
               </p>
             </div>
             <p className="mt-8 flex flex-wrap items-center justify-center gap-x-4 font-naglowek text-xl font-semibold tracking-[0.3em] uppercase">

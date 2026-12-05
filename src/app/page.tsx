@@ -10,7 +10,7 @@ import { kontakt, muzycy } from "@/lib/dane";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "MusicGroup",
-  name: "Witkowski & Copik",
+  name: "Copik & Witkowski",
   alternateName: ["Frywolnie Gryfując", "Dwuosobowa Orkiestra Funkowo-Bluesowa"],
   url: kontakt.url,
   genre: ["Blues", "Funk", "Rock'n'roll"],
